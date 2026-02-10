@@ -1,0 +1,31 @@
+:root {
+    --primary: #4f46e5;
+    --secondary: #22c55e;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --bg: #f4f6fb;
+    --dark-bg: #111827;
+    --card: #ffffff;
+    --text: #1f2937;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.dark {
+    background: var(--dark-bg);
+    color: #f9fafb;
+}
+
+.dark .card {
+    background: #1f2937;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
